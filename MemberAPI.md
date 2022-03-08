@@ -6,7 +6,7 @@
 
 **URL**
 ```text
-POST /auth/login
+POST /member/login
 http://localhost:8080/
 ```
 **Request**
@@ -29,7 +29,7 @@ http://localhost:8080/
 <code>GET</code>요청을 보낸다.
 **URL**
 ```text
-GET /auth/logout
+GET /member/logout
 http://localhost:8080/
 ```
 성공시 200 Status Code(OK)를 출력.
